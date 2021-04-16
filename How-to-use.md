@@ -22,7 +22,7 @@ Input data can be 1d numpy arrays (timeseries) or 3d numpy arrays with dimension
 `plotter = G4CPlotting(processor)` OR
 `plotter = G4CPlotting('/path/to/save/result/ncfile/*.nc')`
 
-**Plotting of 1D input data results.**
+**Plotting of 1D input data results**
 
 If /path/to/save/filename.png is passed as argument data are saved, only shown else.
 
@@ -30,7 +30,7 @@ If /path/to/save/filename.png is passed as argument data are saved, only shown e
 
 `plotter.plot_1d_auxdata()` Shows raw and prepared input data timeseries
 
-**To execute plotting of 3D input data results:**
+**Plotting of 3D input data results**
 
 If /path/to/save/filename.png is passed as argument data are saved, only shown else.
 
