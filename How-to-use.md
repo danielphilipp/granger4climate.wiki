@@ -40,7 +40,7 @@ Define projections for gridded plotting
 
 `proj_params = {'iproj': ccrs.PlateCarree(), 'oproj': ccrs.NorthPolarStereo(), 'extent': [-180, 180, 60, 90], 'resolution': 0.5}`
 
-Run 2D plotting. `orders` defines the model orders to be plotted. `masking` defines whether statistically insignificant pixels should be masked or not. `pval_lim` sets siginificance threshold.
+Run 2D plotting.
 
-`plotter.plot_2d_maps(orders=[1, 5, 10], proj_params=proj_params, masking=True, pval_lim=0.05)`
+`plotter.plot_2d_maps(orders=[1, 5, 10], proj_params=proj_params)`
 
